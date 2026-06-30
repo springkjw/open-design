@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "datepop-pop-ui-design-system-mr0wrgux",
+  "title": "데이트팝 (DatePop) · Pop UI Design System",
+  "version": "0.1.0",
+  "description": "데이트팝 서비스의 사내 디자인 시스템 `pop-ui`를 Open Design에서 재사용 가능한 패키지로 추출한 워크스페이스입니다. 다른 프로젝트는 이 패키지의 토큰·타이포·컴포넌트 규칙을 디자인 방향으로 사용할 수 있습니다.",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
